@@ -23,7 +23,7 @@ home 路径。子目录保留源技能的 `SKILL.md`、引用资源、脚本、�
 Missing Semester 改编材料仍遵循其原声明和
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，课程来源为
 [MIT The Missing Semester](https://missing.csail.mit.edu/)，各技能及练习保留具体讲座来源。
-本仓库根目录的 MIT 许可不替代这些材料已有的许可；“未附独立许可”只描述源目录状态。
+本仓库根目录的 MITNC-1.0 许可不替代这些材料已有的许可；“未附独立许可”只描述源目录状态。
 
 维护时直接编辑仓库副本，不修改个人技能目录。重新同步本机技能时先比较差异，保留本项目
 适配及来源声明，再验证 frontmatter、相对引用和脚本入口。无需把教学练习加载进普通开发任务。
